@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SubscriptionReminder", "SubscriptionReminder\SubscriptionReminder.csproj", "{3061813B-9E19-46D7-AB95-28136A2DE888}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SubscriptionReminder.Test", "SubscriptionReminder.Test\SubscriptionReminder.Test.csproj", "{7236A412-C578-409E-A180-9159425CA145}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SubscriptionReminderLibrary", "SubscriptionReminderLibrary\SubscriptionReminderLibrary.csproj", "{1E28589A-270B-4D80-96E4-FD3DFFB5B324}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3061813B-9E19-46D7-AB95-28136A2DE888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3061813B-9E19-46D7-AB95-28136A2DE888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3061813B-9E19-46D7-AB95-28136A2DE888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3061813B-9E19-46D7-AB95-28136A2DE888}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7236A412-C578-409E-A180-9159425CA145}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7236A412-C578-409E-A180-9159425CA145}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7236A412-C578-409E-A180-9159425CA145}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7236A412-C578-409E-A180-9159425CA145}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E28589A-270B-4D80-96E4-FD3DFFB5B324}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E28589A-270B-4D80-96E4-FD3DFFB5B324}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E28589A-270B-4D80-96E4-FD3DFFB5B324}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E28589A-270B-4D80-96E4-FD3DFFB5B324}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCDAE9DB-9527-4C0A-9A96-2E0055565600}
+	EndGlobalSection
+EndGlobal
